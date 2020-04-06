@@ -5,3 +5,5 @@ https://jupyterlab.readthedocs.io/en/stable/
 https://docs.conda.io/en/latest/
 
 https://readthedocs.org/
+
+https://anaconda.org/k18348384/dashboard
